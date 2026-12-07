@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="EMCGO工作台/EMCGO工作台.csproj" />
+  <Project Path="EMCGO.Tests/EMCGO.Tests.csproj" />
+</Solution>
